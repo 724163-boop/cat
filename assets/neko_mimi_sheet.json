@@ -1,0 +1,12 @@
+{
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "fps": 12,
+  "animations": {
+    "idle":  [0, 1, 2, 1],
+    "walk":  [3, 4, 5, 4],
+    "eat":   [6, 7, 8, 7, 6],
+    "happy": [9, 10, 11, 10],
+    "sleep": [12, 13, 12, 13]
+  }
+}
